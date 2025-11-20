@@ -1,0 +1,13 @@
+<mvc:View
+    controllerName="nttdata.znaviview1to2.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title="View 2" showNavButton="true" navButtonPress=".onBackPress">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Text text="This is View 2"/>
+                <Button text="← Back" press=".onBackPress"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

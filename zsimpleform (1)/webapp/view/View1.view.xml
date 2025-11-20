@@ -1,0 +1,111 @@
+<!-- <mvc:View
+  controllerNFaUme="nttdata.zsimpleform.controller.View1"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:form="sap.ui.layout.form"
+  xmlns:core="sap.ui.core">
+
+  <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+    <Title id="_IDGenTitle1" text="User Details Form" level="H2" />
+
+    <form:SimpleForm
+      id="userForm"
+      editable="true"
+      layout="ResponsiveGridLayout"
+      labelSpanL="3"
+      labelSpanM="3"
+      emptySpanL="4"
+      emptySpanM="4"
+      columnsL="1"
+      columnsM="1">
+
+      <Label id="_IDGenLabel" text="First Name" />
+      <Input id="firstNameInput" placeholder="Enter first name" />
+
+      <Label id="_IDGenLabel1" text="Last Name" />
+      <Input id="lastNameInput" placeholder="Enter last name" />
+
+      <Label id="_IDGenLabel2" text="City" />
+      <Input id="cityInput" placeholder="Enter city" />
+
+      <Label id="_IDGenLabel3" text="Age" />
+      <Input id="ageInput" type="Number" placeholder="Enter age" />
+
+      <Button id="_IDGenButton" text="Submit" press="onSubmit" type="Emphasized" />
+
+    </form:SimpleForm>
+    
+<Table id="userTable" items="{/users}">
+      <columns>
+        <Column><Text text="First Name" /></Column>
+        <Column><Text text="Last Name" /></Column>
+        <Column><Text text="City" /></Column>
+        <Column><Text text="Age" /></Column>
+      </columns>
+      <items>
+        <ColumnListItem>
+          <cells>
+            <Text text="{firstName}" />
+            <Text text="{lastName}" />
+            <Text text="{city}" />
+            <Text text="{age}" />
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+
+  </VBox>
+</mvc:View> -->
+
+<mvc:View
+  controllerName="nttdata.zsimpleform.controller.View1"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:form="sap.ui.layout.form"
+  xmlns:core="sap.ui.core">
+
+  <VBox id="_IDGenVBox" class="sapUiSmallMargin">
+    <Title id="_IDGenTitle" text="Add User" level="H2" />
+
+    <!-- Form -->
+    <form:SimpleForm id="_IDGenSimpleForm"
+      editable="true"
+      layout="ResponsiveGridLayout">
+
+      <Label id="_IDGenLabel" text="First Name" />
+      <Input id="firstNameInput" placeholder="Enter first name" class="smallLabel" width="200px"/>
+
+      <Label id="_IDGenLabel1" text="Last Name" />
+      <Input id="lastNameInput" placeholder="Enter last name" class="smallLabel" width="200px" />
+
+      <Label id="_IDGenLabel2" text="City" />
+      <Input id="cityInput" placeholder="Enter city"  class="smallLabel" width="200px" />
+
+      <Label id="_IDGenLabel3" text="Age" />
+      <Input id="ageInput" type="Number" placeholder="Enter age"  class="smallLabel" width="200px"/>
+
+      <Button id="_IDGenButton" text="submit" press="onSubmit" type="Emphasized"  class="smallLabel" width="200px" />
+    </form:SimpleForm>
+
+    <!-- Table -->
+    <Table id="userTable" items="{/users}">
+      <columns>
+        <Column id="_IDGenColumn1"><Text id="_IDGenText" text="First Name" /></Column>
+        <Column id="_IDGenColumn2"><Text id="_IDGenText1" text="Last Name" /></Column>
+        <Column id="_IDGenColumn3"><Text id="_IDGenText2" text="City" /></Column>
+        <Column id="_IDGenColumn4"><Text id="_IDGenText3" text="Age" /></Column>
+      </columns>
+      <items>
+        <ColumnListItem id="_IDGenColumnListItem">
+          <cells>
+            <Text id="_IDGenText4" text="{firstName}" />
+            <Text id="_IDGenText5" text="{lastName}" />
+            <Text id="_IDGenText6" text="{city}" />
+            <Text id="_IDGenText7" text="{age}" />
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </VBox>
+</mvc:View>
+

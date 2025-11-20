@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Wed Nov 05 2025 10:33:51 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://s24.dest/sap/opu/odata/sap/ZI_SALES_PIE2_CDS",
+    "appName": "zpichart2",
+    "appTitle": "pi chart",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "nttdata",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.35",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.3",
+    "template": "Analytical List Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZI_SALES_PIE2"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

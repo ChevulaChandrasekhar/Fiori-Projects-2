@@ -1,0 +1,95 @@
+{
+  "sap.app": {
+    "id": "nttdata.zloginfm",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "1.0.0"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}"
+  },
+   "crossNavigation": {
+      "inbounds": {
+        "zloginfm-display": {
+          "semanticObject": "zloginfm",
+          "action": "display",
+          "title": "{{zloginfm-display.flpTitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    },
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    },
+    "supportedThemes": ["sap_horizon"]
+  },
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "nttdata.zloginfm.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
+    "dependencies": {
+      "minUI5Version": "1.108.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.ui.layout": {}
+      }
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "nttdata.zloginfm.i18n.i18n"
+        }
+      },
+      "localModel": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/data.json"
+      }
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "nttdata.zloginfm.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "bypassed": {
+          "target": "View1"
+        },
+        "async": true
+      },
+      "routes": [
+        {
+          "pattern": "",
+          "name": "View1",
+          "target": "View1"
+        },
+        {
+          "pattern": "Register",
+          "name": "Register",
+          "target": "Register"
+        }
+      ],
+      "targets": {
+        "View1": {
+          "viewName": "View1"
+        },
+        "Register": {
+          "viewName": "Register"
+        }
+      }
+    }
+  }
+}

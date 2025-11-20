@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0" xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData">
+    <edmx:DataServices m:DataServiceVersion="2.0">
+        <Schema Namespace="ZEMP_PRAC_554_SRV" xml:lang="en" sap:schema-version="1" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+            <EntityType Name="zemp_data" sap:content-version="1">
+                <Key>
+                    <PropertyRef Name="ZempId"/>
+                </Key>
+                <Property Name="ZempId" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="employee id" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZempName" Type="Edm.String" Nullable="false" MaxLength="16" sap:unicode="false" sap:label="EMPNAME" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZempDesig" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Employee Designation" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZempDoj" Type="Edm.DateTime" Precision="7" sap:unicode="false" sap:label="Joining" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZempAddr" Type="Edm.String" Nullable="false" MaxLength="200" sap:unicode="false" sap:label="Employee Address" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZempState" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:value-list="standard" sap:label="Region" sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+                <Property Name="ZempCountry" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:value-list="standard" sap:label="Country/Reg." sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+            </EntityType>
+            <EntityContainer Name="ZEMP_PRAC_554_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx">
+                <EntitySet Name="zemp_dataSet" EntityType="ZEMP_PRAC_554_SRV.zemp_data" sap:creatable="false" sap:updatable="false" sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+            </EntityContainer>
+            <Annotation Term="Core.SchemaVersion" String="1.0.0" xmlns="http://docs.oasis-open.org/odata/ns/edm"/>
+            <atom:link rel="self" href="https://sbxs24.solco.global.nttdata.com:44300/sap/opu/odata/sap/ZEMP_PRAC_554_SRV/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+            <atom:link rel="latest-version" href="https://sbxs24.solco.global.nttdata.com:44300/sap/opu/odata/sap/ZEMP_PRAC_554_SRV/$metadata" xmlns:atom="http://www.w3.org/2005/Atom"/>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Nov 04 2025 12:29:22 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://s24.dest/sap/opu/odata/sap/ZEMP_PRAC_554_SRV",
+    "appName": "zanalyticalpa",
+    "appTitle": "analytical list page",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "nttdata",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.35",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.3",
+    "template": "Analytical List Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "zemp_dataSet"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

@@ -1,0 +1,48 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  controllerName="nttdata.zmasterdetailpage.controller.View1">
+ 
+  <SplitContainer id="SplitApp">
+  
+    <masterPages>
+      <Page id="_IDGenPage" title="{i18n>masterTitle}">
+        <List
+          id="customerList"
+          mode="SingleSelectMaster"
+          items="{/Customers}"
+          selectionChange=".onCustomerSelect">
+          <StandardListItem id="_IDGenStandardListItem"
+            title="{CustomerID}"
+            description="{CompanyName}"
+            type="Active"/>
+        </List>
+      </Page>
+    </masterPages>
+ 
+    <!-- DETAIL -->
+    <detailPages>
+      <Page id="_IDGenPage1" title="{i18n>detailsTitle}">
+        <Table
+          id="orderTable"
+          items="{orders}">
+          <columns>
+            <Column id="_IDGenColumn1"><Text id="_IDGenText" text="{i18n>orderID}" /></Column>
+            <Column id="_IDGenColumn2"><Text id="_IDGenText1" text="{i18n>employeeID}" /></Column>
+            <Column id="_IDGenColumn3"><Text id="_IDGenText2" text="{i18n>shipCountry}" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem id="_IDGenColumnListItem">
+              <cells>
+                <Text id="_IDGenText3" text="{OrderID}" />
+                <Text id="_IDGenText4" text="{EmployeeID}" />
+                <Text id="_IDGenText5" text="{ShipCountry}" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </Page>
+    </detailPages>
+ 
+  </SplitContainer>
+</mvc:View>

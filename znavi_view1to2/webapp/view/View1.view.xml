@@ -1,0 +1,13 @@
+<mvc:View
+    controllerName="nttdata.znaviview1to2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title="View 1">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Text text="This is View 1"/>
+                <Button text="Next →" press=".onNextPress"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

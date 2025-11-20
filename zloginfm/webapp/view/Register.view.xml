@@ -1,0 +1,55 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:layout="sap.ui.layout.form"
+  controllerName="nttdata.zloginfm.controller.Register">
+  <Page id="_IDGenPage" showHeader="false">
+    <content>
+      <FlexBox id="_IDGenFlexBox" direction="Column" fitContainer="true" justifyContent="Start" alignItems="Center" >
+        <VBox id="_IDGenVBox" width="800px" renderType="Bare">
+          <Title id="_IDGenTitle" text="Registration Form" level="H2" class="sapUiMediumMarginBottom" />
+          <Button id="_IDGenButton1" text="Back" icon="sap-icon://nav-back" press="onBackPress" class="sapUiSmallMarginBottom" />
+
+          <layout:SimpleForm id="_IDGenSimpleForm"
+            editable="true"
+            layout="ResponsiveGridLayout"
+            labelSpanXL="4"
+            labelSpanL="4"
+            labelSpanM="6"
+            labelSpanS="12"
+            emptySpanXL="0"
+            emptySpanL="0"
+            emptySpanM="0"
+            emptySpanS="0"
+            columnsXL="2"
+            columnsL="2"
+            columnsM="2">
+
+            <Label id="_IDGenLabel" text="Username*" />
+            <Input id="username1" required="true" />
+
+            <Label id="_IDGenLabel1" text="First Name*" />
+            <Input id="firstName" required="true" />
+
+            <Label id="_IDGenLabel2" text="Last Name*" />
+            <Input id="lastName" required="true" />
+
+            <Label id="_IDGenLabel3" text="Email*" />
+            <Input id="email" type="Email" required="true" />
+
+            <Label id="_IDGenLabel4" text="Password*" />
+            <Input id="password1" type="Password" required="true" />
+
+            <Label id="_IDGenLabel5" text="DOB*" />
+            <DatePicker id="dob" required="true" />
+
+            <Label id="_IDGenLabel6" text="Address*" />
+            <TextArea id="address" rows="3" required="true" />
+
+            <Label id="_IDGenLabel7" text=" " />
+            <CheckBox id="accept" text="Accepted the above information was true" selected="true" />
+          </layout:SimpleForm>
+
+          <Button id="_IDGenButton2" text="Submit" press="onSubmit" type="Emphasized" class="sapUiMediumMarginTop" />
+        </VBox>
+      </FlexBox>
+    </content>
+  </Page>
+</mvc:View>

@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Wed Oct 29 2025 05:59:04 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://s24.dest/sap/opu/odata/sap/ZOVP_SALES_KPI_CDS",
+    "appName": "zoverviewfull",
+    "appTitle": "over view full",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "nttdata",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.35",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.3",
+    "template": "Overview Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Filter Entity Type",
+        "value": "ZOVP_SALES_KPI"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

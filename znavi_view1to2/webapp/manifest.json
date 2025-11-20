@@ -1,0 +1,66 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "nttdata.znaviview1to2",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "Navigation Example",
+    "description": "Navigate between two views"
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "nttdata.znaviview1to2.view.App",
+      "type": "XML",
+      "id": "app",
+      "async": true
+    },
+    "dependencies": {
+      "minUI5Version": "1.120.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "nttdata.znaviview1to2.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true
+      },
+      "routes": [
+        {
+          "name": "RouteView1",
+          "pattern": "",
+          "target": "TargetView1"
+        },
+        {
+          "name": "RouteView2",
+          "pattern": "view2",
+          "target": "TargetView2"
+        }
+      ],
+      "targets": {
+        "TargetView1": {
+          "viewName": "View1"
+        },
+        "TargetView2": {
+          "viewName": "View6"
+        }
+      }
+    }
+  }
+}

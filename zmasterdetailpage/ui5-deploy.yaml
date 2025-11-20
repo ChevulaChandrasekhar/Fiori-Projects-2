@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "3.1"
+metadata:
+  name: nttdata.zmasterdetailpage
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          destination: northwind
+          url: https://services.odata.org/V2/Northwind/Northwind.svc
+        app:
+          name: ZMASTERDETAIL
+          package: Zfiori_314
+          transport: S24K905587
+        exclude:
+          - /test/

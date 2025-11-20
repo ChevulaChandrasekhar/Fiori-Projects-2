@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Wed Oct 15 2025 09:50:01 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://s24.dest/sap/opu/odata/sap/ZSAL_ITEM_001_CDS",
+    "appName": "zuploaded",
+    "appTitle": "uploaded",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "nttdata",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.35",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.1",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "zsal_Item_001"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
